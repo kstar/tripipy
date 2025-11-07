@@ -17,7 +17,7 @@ Examples:
                           child node 'siblingx' of the parent of the current node.
 """
 
-from collections import Hashable
+from collections.abc import Hashable
 from collections import OrderedDict
 
 class Tree_dict(OrderedDict):
